@@ -1,0 +1,82 @@
+/* Base Styles */
+body {
+  font-family: 'Quicksand', sans-serif;
+  background: #fff0f5;
+  color: #444;
+  text-align: center;
+  padding: 50px;
+  transition: background 0.3s, color 0.3s;
+}
+
+header h1 {
+  color: #ff69b4;
+  margin-bottom: 10px;
+}
+
+button#themeToggle {
+  background: #ff82a9;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 30px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button#themeToggle:hover {
+  transform: translateY(-2px);
+  background: #ff69b4;
+}
+
+/* Gallery */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Cards */
+.card {
+  background: #ffebf0;
+  border-radius: 16px;
+  padding: 15px;
+  width: 250px;
+  box-shadow: 0 6px 15px rgba(255,182,193,0.3);
+  transition: transform 0.3s, box-shadow 0.3s, opacity 0.5s;
+  opacity: 0;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+/* Hover Effect */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(255,182,193,0.5);
+}
+
+/* Fade-in Animation */
+.card.fade-in {
+  opacity: 1;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background: #222;
+  color: #eee;
+}
+
+body.dark-mode .card {
+  background: #333;
+  box-shadow: 0 6px 15px rgba(200,100,150,0.5);
+}
+
+body.dark-mode button#themeToggle {
+  background: #ff82a9;
+  color: white;
+}
